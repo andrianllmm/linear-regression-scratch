@@ -1,5 +1,5 @@
 import numpy as np
-from metrics import mean_squared_error
+from linear_regression.metrics import mean_squared_error
 
 
 class SimpleLinearRegression:
