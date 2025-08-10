@@ -5,6 +5,6 @@ dependencies:
   - python=3.10
   - numpy
   - matplotlib
-  - ipykernel
-  - sklearn
+  - scikit-learn
   - pytest
+  - ipykernel
